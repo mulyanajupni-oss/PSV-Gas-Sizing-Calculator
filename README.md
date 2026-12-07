@@ -1,4 +1,4 @@
-# Kalkulator sizing Pressure Safety Valve (PSV) untuk gas
+# Kalkulator Sizing Pressure Safety Valve (PSV) untuk Fluida Gas
 
 Notebook [psv_gas_calculator.ipynb](psv_gas_calculator.ipynb) menghitung luas orifice yang dibutuhkan, memilih ukuran orifice dari tabel VBA, dan menghitung kapasitas pelepasan `Wr`. Notebook ini mengadaptasi prosedur `CB_Cal_Click` dari workbook `PSV Gas.xlsm` untuk perhitungan gas atau uap fase tunggal.
 
